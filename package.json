@@ -1,0 +1,19 @@
+{
+  "name": "redis",
+  "version": "1.0.0",
+  "description": "A utility for Redis caching with support for Upstash (HTTP) and ioredis (TCP).",
+  "main": "example.js",
+  "scripts": {
+    "start": "node example.js"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.35.3",
+    "express": "^5.1.0",
+    "ioredis": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
